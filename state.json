@@ -1,15 +1,15 @@
 {
   "fail_streak": {
     "croma": 0,
-    "reliance": 368,
+    "reliance": 369,
     "vijaysales": 0,
     "apple": 0,
     "flipkart": 0,
-    "amazon": 4
+    "amazon": 0
   },
   "last_alert": {
     "drop:flipkart": "2026-10-07T23:46:05.331779+05:30",
-    "drop:amazon": "2026-12-01T19:07:52.736842+05:30",
+    "drop:amazon": "2026-12-05T22:14:42.053234+05:30",
     "drop:vijaysales": "2026-09-01T21:24:47.408214+05:30",
     "target:amazon": "2026-11-23T02:56:33.122129+05:30",
     "atl": "2026-10-12T09:15:53.342773+05:30",
